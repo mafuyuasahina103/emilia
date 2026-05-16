@@ -17,3 +17,7 @@ invocar la terminal para las credenciales,parte superior terminal -> new termina
 git config --global user.name "mafuyuasahina103"
 
 git config --global user.email "2500897@agustiniano.net"
+
+en la parte lateral izquierda,click en source control debajo de la lupa
+
+escribir un mensaje obligatorio y darle en el boton commit cuando hay cambios
